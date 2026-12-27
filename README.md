@@ -109,5 +109,5 @@ Level files are plain-text `.dat` files containing one or more mazes. Each maze 
 
 ## Authors
 
-- **Olavo Henrique Duarte Gomes** — [GitHub](https://github.com/OlavoGomes) · [LinkedIn](www.linkedin.com/in/olavogomesdev)
+- **Olavo Henrique Duarte Gomes** — [GitHub](https://github.com/OlavoGomes) · [LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Folavogomesdev)
 - **Luca Fernandes França** — [GitHub](https://github.com/lucafranca23)
